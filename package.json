@@ -1,0 +1,27 @@
+{
+  "name": "todo-node-express",
+  "version": "1.0.0",
+  "description": "A simple, beginner-friendly Todo REST API built with Node.js, Express.js, and PostgreSQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "todo",
+    "api",
+    "express",
+    "postgresql",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1",
+    "morgan": "^1.10.1",
+    "pg": "^8.18.0"
+  }
+}
